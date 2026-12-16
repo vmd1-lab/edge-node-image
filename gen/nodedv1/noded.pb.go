@@ -5,7 +5,7 @@
 // versions:
 // 	protoc-gen-go v1.36.12
 // 	protoc        v7.36.2
-// source: noded.proto
+// source: proto/noded.proto
 
 package nodedv1
 
@@ -32,7 +32,7 @@ type StatusRequest struct {
 
 func (x *StatusRequest) Reset() {
 	*x = StatusRequest{}
-	mi := &file_noded_proto_msgTypes[0]
+	mi := &file_proto_noded_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -44,7 +44,7 @@ func (x *StatusRequest) String() string {
 func (*StatusRequest) ProtoMessage() {}
 
 func (x *StatusRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[0]
+	mi := &file_proto_noded_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -57,7 +57,7 @@ func (x *StatusRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use StatusRequest.ProtoReflect.Descriptor instead.
 func (*StatusRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{0}
+	return file_proto_noded_proto_rawDescGZIP(), []int{0}
 }
 
 type StatusResponse struct {
@@ -79,7 +79,7 @@ type StatusResponse struct {
 
 func (x *StatusResponse) Reset() {
 	*x = StatusResponse{}
-	mi := &file_noded_proto_msgTypes[1]
+	mi := &file_proto_noded_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -91,7 +91,7 @@ func (x *StatusResponse) String() string {
 func (*StatusResponse) ProtoMessage() {}
 
 func (x *StatusResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[1]
+	mi := &file_proto_noded_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -104,7 +104,7 @@ func (x *StatusResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use StatusResponse.ProtoReflect.Descriptor instead.
 func (*StatusResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{1}
+	return file_proto_noded_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *StatusResponse) GetImageVersion() string {
@@ -195,7 +195,7 @@ type LogsRequest struct {
 
 func (x *LogsRequest) Reset() {
 	*x = LogsRequest{}
-	mi := &file_noded_proto_msgTypes[2]
+	mi := &file_proto_noded_proto_msgTypes[2]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -207,7 +207,7 @@ func (x *LogsRequest) String() string {
 func (*LogsRequest) ProtoMessage() {}
 
 func (x *LogsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[2]
+	mi := &file_proto_noded_proto_msgTypes[2]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -220,7 +220,7 @@ func (x *LogsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use LogsRequest.ProtoReflect.Descriptor instead.
 func (*LogsRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{2}
+	return file_proto_noded_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *LogsRequest) GetUnit() string {
@@ -253,7 +253,7 @@ type LogLine struct {
 
 func (x *LogLine) Reset() {
 	*x = LogLine{}
-	mi := &file_noded_proto_msgTypes[3]
+	mi := &file_proto_noded_proto_msgTypes[3]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -265,7 +265,7 @@ func (x *LogLine) String() string {
 func (*LogLine) ProtoMessage() {}
 
 func (x *LogLine) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[3]
+	mi := &file_proto_noded_proto_msgTypes[3]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -278,7 +278,7 @@ func (x *LogLine) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use LogLine.ProtoReflect.Descriptor instead.
 func (*LogLine) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{3}
+	return file_proto_noded_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *LogLine) GetText() string {
@@ -296,7 +296,7 @@ type CheckUpdateRequest struct {
 
 func (x *CheckUpdateRequest) Reset() {
 	*x = CheckUpdateRequest{}
-	mi := &file_noded_proto_msgTypes[4]
+	mi := &file_proto_noded_proto_msgTypes[4]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -308,7 +308,7 @@ func (x *CheckUpdateRequest) String() string {
 func (*CheckUpdateRequest) ProtoMessage() {}
 
 func (x *CheckUpdateRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[4]
+	mi := &file_proto_noded_proto_msgTypes[4]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -321,7 +321,7 @@ func (x *CheckUpdateRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckUpdateRequest.ProtoReflect.Descriptor instead.
 func (*CheckUpdateRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{4}
+	return file_proto_noded_proto_rawDescGZIP(), []int{4}
 }
 
 type CheckUpdateResponse struct {
@@ -335,7 +335,7 @@ type CheckUpdateResponse struct {
 
 func (x *CheckUpdateResponse) Reset() {
 	*x = CheckUpdateResponse{}
-	mi := &file_noded_proto_msgTypes[5]
+	mi := &file_proto_noded_proto_msgTypes[5]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -347,7 +347,7 @@ func (x *CheckUpdateResponse) String() string {
 func (*CheckUpdateResponse) ProtoMessage() {}
 
 func (x *CheckUpdateResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[5]
+	mi := &file_proto_noded_proto_msgTypes[5]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -360,7 +360,7 @@ func (x *CheckUpdateResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckUpdateResponse.ProtoReflect.Descriptor instead.
 func (*CheckUpdateResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{5}
+	return file_proto_noded_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *CheckUpdateResponse) GetCurrentVersion() string {
@@ -393,7 +393,7 @@ type StageUpdateRequest struct {
 
 func (x *StageUpdateRequest) Reset() {
 	*x = StageUpdateRequest{}
-	mi := &file_noded_proto_msgTypes[6]
+	mi := &file_proto_noded_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -405,7 +405,7 @@ func (x *StageUpdateRequest) String() string {
 func (*StageUpdateRequest) ProtoMessage() {}
 
 func (x *StageUpdateRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[6]
+	mi := &file_proto_noded_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -418,7 +418,7 @@ func (x *StageUpdateRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use StageUpdateRequest.ProtoReflect.Descriptor instead.
 func (*StageUpdateRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{6}
+	return file_proto_noded_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *StageUpdateRequest) GetTargetVersion() string {
@@ -438,7 +438,7 @@ type StageUpdateResponse struct {
 
 func (x *StageUpdateResponse) Reset() {
 	*x = StageUpdateResponse{}
-	mi := &file_noded_proto_msgTypes[7]
+	mi := &file_proto_noded_proto_msgTypes[7]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -450,7 +450,7 @@ func (x *StageUpdateResponse) String() string {
 func (*StageUpdateResponse) ProtoMessage() {}
 
 func (x *StageUpdateResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[7]
+	mi := &file_proto_noded_proto_msgTypes[7]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -463,7 +463,7 @@ func (x *StageUpdateResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use StageUpdateResponse.ProtoReflect.Descriptor instead.
 func (*StageUpdateResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{7}
+	return file_proto_noded_proto_rawDescGZIP(), []int{7}
 }
 
 func (x *StageUpdateResponse) GetStagedVersion() string {
@@ -488,7 +488,7 @@ type GetUpdateConfigRequest struct {
 
 func (x *GetUpdateConfigRequest) Reset() {
 	*x = GetUpdateConfigRequest{}
-	mi := &file_noded_proto_msgTypes[8]
+	mi := &file_proto_noded_proto_msgTypes[8]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -500,7 +500,7 @@ func (x *GetUpdateConfigRequest) String() string {
 func (*GetUpdateConfigRequest) ProtoMessage() {}
 
 func (x *GetUpdateConfigRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[8]
+	mi := &file_proto_noded_proto_msgTypes[8]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -513,7 +513,7 @@ func (x *GetUpdateConfigRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetUpdateConfigRequest.ProtoReflect.Descriptor instead.
 func (*GetUpdateConfigRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{8}
+	return file_proto_noded_proto_rawDescGZIP(), []int{8}
 }
 
 type UpdateConfig struct {
@@ -526,7 +526,7 @@ type UpdateConfig struct {
 
 func (x *UpdateConfig) Reset() {
 	*x = UpdateConfig{}
-	mi := &file_noded_proto_msgTypes[9]
+	mi := &file_proto_noded_proto_msgTypes[9]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -538,7 +538,7 @@ func (x *UpdateConfig) String() string {
 func (*UpdateConfig) ProtoMessage() {}
 
 func (x *UpdateConfig) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[9]
+	mi := &file_proto_noded_proto_msgTypes[9]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -551,7 +551,7 @@ func (x *UpdateConfig) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UpdateConfig.ProtoReflect.Descriptor instead.
 func (*UpdateConfig) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{9}
+	return file_proto_noded_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *UpdateConfig) GetUpdateUrl() string {
@@ -569,7 +569,7 @@ type SetUpdateConfigResponse struct {
 
 func (x *SetUpdateConfigResponse) Reset() {
 	*x = SetUpdateConfigResponse{}
-	mi := &file_noded_proto_msgTypes[10]
+	mi := &file_proto_noded_proto_msgTypes[10]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -581,7 +581,7 @@ func (x *SetUpdateConfigResponse) String() string {
 func (*SetUpdateConfigResponse) ProtoMessage() {}
 
 func (x *SetUpdateConfigResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[10]
+	mi := &file_proto_noded_proto_msgTypes[10]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -594,7 +594,7 @@ func (x *SetUpdateConfigResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use SetUpdateConfigResponse.ProtoReflect.Descriptor instead.
 func (*SetUpdateConfigResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{10}
+	return file_proto_noded_proto_rawDescGZIP(), []int{10}
 }
 
 type RebootRequest struct {
@@ -605,7 +605,7 @@ type RebootRequest struct {
 
 func (x *RebootRequest) Reset() {
 	*x = RebootRequest{}
-	mi := &file_noded_proto_msgTypes[11]
+	mi := &file_proto_noded_proto_msgTypes[11]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -617,7 +617,7 @@ func (x *RebootRequest) String() string {
 func (*RebootRequest) ProtoMessage() {}
 
 func (x *RebootRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[11]
+	mi := &file_proto_noded_proto_msgTypes[11]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -630,7 +630,7 @@ func (x *RebootRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RebootRequest.ProtoReflect.Descriptor instead.
 func (*RebootRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{11}
+	return file_proto_noded_proto_rawDescGZIP(), []int{11}
 }
 
 type RebootResponse struct {
@@ -641,7 +641,7 @@ type RebootResponse struct {
 
 func (x *RebootResponse) Reset() {
 	*x = RebootResponse{}
-	mi := &file_noded_proto_msgTypes[12]
+	mi := &file_proto_noded_proto_msgTypes[12]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -653,7 +653,7 @@ func (x *RebootResponse) String() string {
 func (*RebootResponse) ProtoMessage() {}
 
 func (x *RebootResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[12]
+	mi := &file_proto_noded_proto_msgTypes[12]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -666,7 +666,7 @@ func (x *RebootResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RebootResponse.ProtoReflect.Descriptor instead.
 func (*RebootResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{12}
+	return file_proto_noded_proto_rawDescGZIP(), []int{12}
 }
 
 // version: an installed image version, e.g. "1.0.0"; the matching boot entry is edge-node_<version>.efi.
@@ -680,7 +680,7 @@ type SetBootSlotRequest struct {
 
 func (x *SetBootSlotRequest) Reset() {
 	*x = SetBootSlotRequest{}
-	mi := &file_noded_proto_msgTypes[13]
+	mi := &file_proto_noded_proto_msgTypes[13]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -692,7 +692,7 @@ func (x *SetBootSlotRequest) String() string {
 func (*SetBootSlotRequest) ProtoMessage() {}
 
 func (x *SetBootSlotRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[13]
+	mi := &file_proto_noded_proto_msgTypes[13]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -705,7 +705,7 @@ func (x *SetBootSlotRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use SetBootSlotRequest.ProtoReflect.Descriptor instead.
 func (*SetBootSlotRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{13}
+	return file_proto_noded_proto_rawDescGZIP(), []int{13}
 }
 
 func (x *SetBootSlotRequest) GetVersion() string {
@@ -730,7 +730,7 @@ type SetBootSlotResponse struct {
 
 func (x *SetBootSlotResponse) Reset() {
 	*x = SetBootSlotResponse{}
-	mi := &file_noded_proto_msgTypes[14]
+	mi := &file_proto_noded_proto_msgTypes[14]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -742,7 +742,7 @@ func (x *SetBootSlotResponse) String() string {
 func (*SetBootSlotResponse) ProtoMessage() {}
 
 func (x *SetBootSlotResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[14]
+	mi := &file_proto_noded_proto_msgTypes[14]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -755,7 +755,7 @@ func (x *SetBootSlotResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use SetBootSlotResponse.ProtoReflect.Descriptor instead.
 func (*SetBootSlotResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{14}
+	return file_proto_noded_proto_rawDescGZIP(), []int{14}
 }
 
 type GetRegistryConfigRequest struct {
@@ -766,7 +766,7 @@ type GetRegistryConfigRequest struct {
 
 func (x *GetRegistryConfigRequest) Reset() {
 	*x = GetRegistryConfigRequest{}
-	mi := &file_noded_proto_msgTypes[15]
+	mi := &file_proto_noded_proto_msgTypes[15]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -778,7 +778,7 @@ func (x *GetRegistryConfigRequest) String() string {
 func (*GetRegistryConfigRequest) ProtoMessage() {}
 
 func (x *GetRegistryConfigRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[15]
+	mi := &file_proto_noded_proto_msgTypes[15]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -791,7 +791,7 @@ func (x *GetRegistryConfigRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetRegistryConfigRequest.ProtoReflect.Descriptor instead.
 func (*GetRegistryConfigRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{15}
+	return file_proto_noded_proto_rawDescGZIP(), []int{15}
 }
 
 type RegistryConfig struct {
@@ -805,7 +805,7 @@ type RegistryConfig struct {
 
 func (x *RegistryConfig) Reset() {
 	*x = RegistryConfig{}
-	mi := &file_noded_proto_msgTypes[16]
+	mi := &file_proto_noded_proto_msgTypes[16]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -817,7 +817,7 @@ func (x *RegistryConfig) String() string {
 func (*RegistryConfig) ProtoMessage() {}
 
 func (x *RegistryConfig) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[16]
+	mi := &file_proto_noded_proto_msgTypes[16]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -830,7 +830,7 @@ func (x *RegistryConfig) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RegistryConfig.ProtoReflect.Descriptor instead.
 func (*RegistryConfig) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{16}
+	return file_proto_noded_proto_rawDescGZIP(), []int{16}
 }
 
 func (x *RegistryConfig) GetDockerIoMirror() string {
@@ -856,7 +856,7 @@ type SetRegistryConfigResponse struct {
 
 func (x *SetRegistryConfigResponse) Reset() {
 	*x = SetRegistryConfigResponse{}
-	mi := &file_noded_proto_msgTypes[17]
+	mi := &file_proto_noded_proto_msgTypes[17]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -868,7 +868,7 @@ func (x *SetRegistryConfigResponse) String() string {
 func (*SetRegistryConfigResponse) ProtoMessage() {}
 
 func (x *SetRegistryConfigResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[17]
+	mi := &file_proto_noded_proto_msgTypes[17]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -881,7 +881,7 @@ func (x *SetRegistryConfigResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use SetRegistryConfigResponse.ProtoReflect.Descriptor instead.
 func (*SetRegistryConfigResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{17}
+	return file_proto_noded_proto_rawDescGZIP(), []int{17}
 }
 
 func (x *SetRegistryConfigResponse) GetK3SAgentRestarted() bool {
@@ -899,7 +899,7 @@ type GetConfigRequest struct {
 
 func (x *GetConfigRequest) Reset() {
 	*x = GetConfigRequest{}
-	mi := &file_noded_proto_msgTypes[18]
+	mi := &file_proto_noded_proto_msgTypes[18]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -911,7 +911,7 @@ func (x *GetConfigRequest) String() string {
 func (*GetConfigRequest) ProtoMessage() {}
 
 func (x *GetConfigRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[18]
+	mi := &file_proto_noded_proto_msgTypes[18]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -924,7 +924,7 @@ func (x *GetConfigRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetConfigRequest.ProtoReflect.Descriptor instead.
 func (*GetConfigRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{18}
+	return file_proto_noded_proto_rawDescGZIP(), []int{18}
 }
 
 type ConfigState struct {
@@ -941,7 +941,7 @@ type ConfigState struct {
 
 func (x *ConfigState) Reset() {
 	*x = ConfigState{}
-	mi := &file_noded_proto_msgTypes[19]
+	mi := &file_proto_noded_proto_msgTypes[19]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -953,7 +953,7 @@ func (x *ConfigState) String() string {
 func (*ConfigState) ProtoMessage() {}
 
 func (x *ConfigState) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[19]
+	mi := &file_proto_noded_proto_msgTypes[19]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -966,7 +966,7 @@ func (x *ConfigState) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ConfigState.ProtoReflect.Descriptor instead.
 func (*ConfigState) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{19}
+	return file_proto_noded_proto_rawDescGZIP(), []int{19}
 }
 
 func (x *ConfigState) GetAppliedJson() string {
@@ -1020,7 +1020,7 @@ type ValidateConfigRequest struct {
 
 func (x *ValidateConfigRequest) Reset() {
 	*x = ValidateConfigRequest{}
-	mi := &file_noded_proto_msgTypes[20]
+	mi := &file_proto_noded_proto_msgTypes[20]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1032,7 +1032,7 @@ func (x *ValidateConfigRequest) String() string {
 func (*ValidateConfigRequest) ProtoMessage() {}
 
 func (x *ValidateConfigRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[20]
+	mi := &file_proto_noded_proto_msgTypes[20]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1045,7 +1045,7 @@ func (x *ValidateConfigRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ValidateConfigRequest.ProtoReflect.Descriptor instead.
 func (*ValidateConfigRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{20}
+	return file_proto_noded_proto_rawDescGZIP(), []int{20}
 }
 
 func (x *ValidateConfigRequest) GetSpecJson() string {
@@ -1067,7 +1067,7 @@ type ValidateConfigResponse struct {
 
 func (x *ValidateConfigResponse) Reset() {
 	*x = ValidateConfigResponse{}
-	mi := &file_noded_proto_msgTypes[21]
+	mi := &file_proto_noded_proto_msgTypes[21]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1079,7 +1079,7 @@ func (x *ValidateConfigResponse) String() string {
 func (*ValidateConfigResponse) ProtoMessage() {}
 
 func (x *ValidateConfigResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[21]
+	mi := &file_proto_noded_proto_msgTypes[21]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1092,7 +1092,7 @@ func (x *ValidateConfigResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ValidateConfigResponse.ProtoReflect.Descriptor instead.
 func (*ValidateConfigResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{21}
+	return file_proto_noded_proto_rawDescGZIP(), []int{21}
 }
 
 func (x *ValidateConfigResponse) GetValid() bool {
@@ -1133,7 +1133,7 @@ type SetConfigOverrideRequest struct {
 
 func (x *SetConfigOverrideRequest) Reset() {
 	*x = SetConfigOverrideRequest{}
-	mi := &file_noded_proto_msgTypes[22]
+	mi := &file_proto_noded_proto_msgTypes[22]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1145,7 +1145,7 @@ func (x *SetConfigOverrideRequest) String() string {
 func (*SetConfigOverrideRequest) ProtoMessage() {}
 
 func (x *SetConfigOverrideRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[22]
+	mi := &file_proto_noded_proto_msgTypes[22]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1158,7 +1158,7 @@ func (x *SetConfigOverrideRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use SetConfigOverrideRequest.ProtoReflect.Descriptor instead.
 func (*SetConfigOverrideRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{22}
+	return file_proto_noded_proto_rawDescGZIP(), []int{22}
 }
 
 func (x *SetConfigOverrideRequest) GetSpecJson() string {
@@ -1184,7 +1184,7 @@ type SetConfigOverrideResponse struct {
 
 func (x *SetConfigOverrideResponse) Reset() {
 	*x = SetConfigOverrideResponse{}
-	mi := &file_noded_proto_msgTypes[23]
+	mi := &file_proto_noded_proto_msgTypes[23]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1196,7 +1196,7 @@ func (x *SetConfigOverrideResponse) String() string {
 func (*SetConfigOverrideResponse) ProtoMessage() {}
 
 func (x *SetConfigOverrideResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[23]
+	mi := &file_proto_noded_proto_msgTypes[23]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1209,7 +1209,7 @@ func (x *SetConfigOverrideResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use SetConfigOverrideResponse.ProtoReflect.Descriptor instead.
 func (*SetConfigOverrideResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{23}
+	return file_proto_noded_proto_rawDescGZIP(), []int{23}
 }
 
 func (x *SetConfigOverrideResponse) GetExpires() string {
@@ -1227,7 +1227,7 @@ type ClearConfigOverrideRequest struct {
 
 func (x *ClearConfigOverrideRequest) Reset() {
 	*x = ClearConfigOverrideRequest{}
-	mi := &file_noded_proto_msgTypes[24]
+	mi := &file_proto_noded_proto_msgTypes[24]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1239,7 +1239,7 @@ func (x *ClearConfigOverrideRequest) String() string {
 func (*ClearConfigOverrideRequest) ProtoMessage() {}
 
 func (x *ClearConfigOverrideRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[24]
+	mi := &file_proto_noded_proto_msgTypes[24]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1252,7 +1252,7 @@ func (x *ClearConfigOverrideRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ClearConfigOverrideRequest.ProtoReflect.Descriptor instead.
 func (*ClearConfigOverrideRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{24}
+	return file_proto_noded_proto_rawDescGZIP(), []int{24}
 }
 
 type ClearConfigOverrideResponse struct {
@@ -1263,7 +1263,7 @@ type ClearConfigOverrideResponse struct {
 
 func (x *ClearConfigOverrideResponse) Reset() {
 	*x = ClearConfigOverrideResponse{}
-	mi := &file_noded_proto_msgTypes[25]
+	mi := &file_proto_noded_proto_msgTypes[25]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1275,7 +1275,7 @@ func (x *ClearConfigOverrideResponse) String() string {
 func (*ClearConfigOverrideResponse) ProtoMessage() {}
 
 func (x *ClearConfigOverrideResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[25]
+	mi := &file_proto_noded_proto_msgTypes[25]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1288,7 +1288,7 @@ func (x *ClearConfigOverrideResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ClearConfigOverrideResponse.ProtoReflect.Descriptor instead.
 func (*ClearConfigOverrideResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{25}
+	return file_proto_noded_proto_rawDescGZIP(), []int{25}
 }
 
 // kind: image, boot, memory, psi, mounts, sysctl, modules, processes, netstat, cgroups, services, tailscale, kubelet, time, config
@@ -1303,7 +1303,7 @@ type InspectRequest struct {
 
 func (x *InspectRequest) Reset() {
 	*x = InspectRequest{}
-	mi := &file_noded_proto_msgTypes[26]
+	mi := &file_proto_noded_proto_msgTypes[26]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1315,7 +1315,7 @@ func (x *InspectRequest) String() string {
 func (*InspectRequest) ProtoMessage() {}
 
 func (x *InspectRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[26]
+	mi := &file_proto_noded_proto_msgTypes[26]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1328,7 +1328,7 @@ func (x *InspectRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use InspectRequest.ProtoReflect.Descriptor instead.
 func (*InspectRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{26}
+	return file_proto_noded_proto_rawDescGZIP(), []int{26}
 }
 
 func (x *InspectRequest) GetKind() string {
@@ -1361,7 +1361,7 @@ type InspectResponse struct {
 
 func (x *InspectResponse) Reset() {
 	*x = InspectResponse{}
-	mi := &file_noded_proto_msgTypes[27]
+	mi := &file_proto_noded_proto_msgTypes[27]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1373,7 +1373,7 @@ func (x *InspectResponse) String() string {
 func (*InspectResponse) ProtoMessage() {}
 
 func (x *InspectResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[27]
+	mi := &file_proto_noded_proto_msgTypes[27]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1386,7 +1386,7 @@ func (x *InspectResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use InspectResponse.ProtoReflect.Descriptor instead.
 func (*InspectResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{27}
+	return file_proto_noded_proto_rawDescGZIP(), []int{27}
 }
 
 func (x *InspectResponse) GetJson() string {
@@ -1405,7 +1405,7 @@ type ListFilesRequest struct {
 
 func (x *ListFilesRequest) Reset() {
 	*x = ListFilesRequest{}
-	mi := &file_noded_proto_msgTypes[28]
+	mi := &file_proto_noded_proto_msgTypes[28]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1417,7 +1417,7 @@ func (x *ListFilesRequest) String() string {
 func (*ListFilesRequest) ProtoMessage() {}
 
 func (x *ListFilesRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[28]
+	mi := &file_proto_noded_proto_msgTypes[28]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1430,7 +1430,7 @@ func (x *ListFilesRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListFilesRequest.ProtoReflect.Descriptor instead.
 func (*ListFilesRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{28}
+	return file_proto_noded_proto_rawDescGZIP(), []int{28}
 }
 
 func (x *ListFilesRequest) GetPath() string {
@@ -1449,7 +1449,7 @@ type ListFilesResponse struct {
 
 func (x *ListFilesResponse) Reset() {
 	*x = ListFilesResponse{}
-	mi := &file_noded_proto_msgTypes[29]
+	mi := &file_proto_noded_proto_msgTypes[29]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1461,7 +1461,7 @@ func (x *ListFilesResponse) String() string {
 func (*ListFilesResponse) ProtoMessage() {}
 
 func (x *ListFilesResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[29]
+	mi := &file_proto_noded_proto_msgTypes[29]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1474,7 +1474,7 @@ func (x *ListFilesResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListFilesResponse.ProtoReflect.Descriptor instead.
 func (*ListFilesResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{29}
+	return file_proto_noded_proto_rawDescGZIP(), []int{29}
 }
 
 func (x *ListFilesResponse) GetJson() string {
@@ -1494,7 +1494,7 @@ type ReadFileRequest struct {
 
 func (x *ReadFileRequest) Reset() {
 	*x = ReadFileRequest{}
-	mi := &file_noded_proto_msgTypes[30]
+	mi := &file_proto_noded_proto_msgTypes[30]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1506,7 +1506,7 @@ func (x *ReadFileRequest) String() string {
 func (*ReadFileRequest) ProtoMessage() {}
 
 func (x *ReadFileRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[30]
+	mi := &file_proto_noded_proto_msgTypes[30]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1519,7 +1519,7 @@ func (x *ReadFileRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReadFileRequest.ProtoReflect.Descriptor instead.
 func (*ReadFileRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{30}
+	return file_proto_noded_proto_rawDescGZIP(), []int{30}
 }
 
 func (x *ReadFileRequest) GetPath() string {
@@ -1545,7 +1545,7 @@ type ReadFileResponse struct {
 
 func (x *ReadFileResponse) Reset() {
 	*x = ReadFileResponse{}
-	mi := &file_noded_proto_msgTypes[31]
+	mi := &file_proto_noded_proto_msgTypes[31]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1557,7 +1557,7 @@ func (x *ReadFileResponse) String() string {
 func (*ReadFileResponse) ProtoMessage() {}
 
 func (x *ReadFileResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[31]
+	mi := &file_proto_noded_proto_msgTypes[31]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1570,7 +1570,7 @@ func (x *ReadFileResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReadFileResponse.ProtoReflect.Descriptor instead.
 func (*ReadFileResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{31}
+	return file_proto_noded_proto_rawDescGZIP(), []int{31}
 }
 
 func (x *ReadFileResponse) GetData() []byte {
@@ -1590,7 +1590,7 @@ type ServiceRequest struct {
 
 func (x *ServiceRequest) Reset() {
 	*x = ServiceRequest{}
-	mi := &file_noded_proto_msgTypes[32]
+	mi := &file_proto_noded_proto_msgTypes[32]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1602,7 +1602,7 @@ func (x *ServiceRequest) String() string {
 func (*ServiceRequest) ProtoMessage() {}
 
 func (x *ServiceRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[32]
+	mi := &file_proto_noded_proto_msgTypes[32]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1615,7 +1615,7 @@ func (x *ServiceRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ServiceRequest.ProtoReflect.Descriptor instead.
 func (*ServiceRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{32}
+	return file_proto_noded_proto_rawDescGZIP(), []int{32}
 }
 
 func (x *ServiceRequest) GetAction() string {
@@ -1641,7 +1641,7 @@ type ServiceResponse struct {
 
 func (x *ServiceResponse) Reset() {
 	*x = ServiceResponse{}
-	mi := &file_noded_proto_msgTypes[33]
+	mi := &file_proto_noded_proto_msgTypes[33]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1653,7 +1653,7 @@ func (x *ServiceResponse) String() string {
 func (*ServiceResponse) ProtoMessage() {}
 
 func (x *ServiceResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[33]
+	mi := &file_proto_noded_proto_msgTypes[33]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1666,7 +1666,7 @@ func (x *ServiceResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ServiceResponse.ProtoReflect.Descriptor instead.
 func (*ServiceResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{33}
+	return file_proto_noded_proto_rawDescGZIP(), []int{33}
 }
 
 func (x *ServiceResponse) GetOutput() string {
@@ -1684,7 +1684,7 @@ type HealthRequest struct {
 
 func (x *HealthRequest) Reset() {
 	*x = HealthRequest{}
-	mi := &file_noded_proto_msgTypes[34]
+	mi := &file_proto_noded_proto_msgTypes[34]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1696,7 +1696,7 @@ func (x *HealthRequest) String() string {
 func (*HealthRequest) ProtoMessage() {}
 
 func (x *HealthRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[34]
+	mi := &file_proto_noded_proto_msgTypes[34]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1709,7 +1709,7 @@ func (x *HealthRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use HealthRequest.ProtoReflect.Descriptor instead.
 func (*HealthRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{34}
+	return file_proto_noded_proto_rawDescGZIP(), []int{34}
 }
 
 type HealthResponse struct {
@@ -1722,7 +1722,7 @@ type HealthResponse struct {
 
 func (x *HealthResponse) Reset() {
 	*x = HealthResponse{}
-	mi := &file_noded_proto_msgTypes[35]
+	mi := &file_proto_noded_proto_msgTypes[35]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1734,7 +1734,7 @@ func (x *HealthResponse) String() string {
 func (*HealthResponse) ProtoMessage() {}
 
 func (x *HealthResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[35]
+	mi := &file_proto_noded_proto_msgTypes[35]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1747,7 +1747,7 @@ func (x *HealthResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use HealthResponse.ProtoReflect.Descriptor instead.
 func (*HealthResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{35}
+	return file_proto_noded_proto_rawDescGZIP(), []int{35}
 }
 
 func (x *HealthResponse) GetOk() bool {
@@ -1774,7 +1774,7 @@ type EventsRequest struct {
 
 func (x *EventsRequest) Reset() {
 	*x = EventsRequest{}
-	mi := &file_noded_proto_msgTypes[36]
+	mi := &file_proto_noded_proto_msgTypes[36]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1786,7 +1786,7 @@ func (x *EventsRequest) String() string {
 func (*EventsRequest) ProtoMessage() {}
 
 func (x *EventsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[36]
+	mi := &file_proto_noded_proto_msgTypes[36]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1799,7 +1799,7 @@ func (x *EventsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use EventsRequest.ProtoReflect.Descriptor instead.
 func (*EventsRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{36}
+	return file_proto_noded_proto_rawDescGZIP(), []int{36}
 }
 
 func (x *EventsRequest) GetTailLines() uint32 {
@@ -1824,7 +1824,7 @@ type SupportRequest struct {
 
 func (x *SupportRequest) Reset() {
 	*x = SupportRequest{}
-	mi := &file_noded_proto_msgTypes[37]
+	mi := &file_proto_noded_proto_msgTypes[37]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1836,7 +1836,7 @@ func (x *SupportRequest) String() string {
 func (*SupportRequest) ProtoMessage() {}
 
 func (x *SupportRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[37]
+	mi := &file_proto_noded_proto_msgTypes[37]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1849,7 +1849,7 @@ func (x *SupportRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use SupportRequest.ProtoReflect.Descriptor instead.
 func (*SupportRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{37}
+	return file_proto_noded_proto_rawDescGZIP(), []int{37}
 }
 
 type Chunk struct {
@@ -1861,7 +1861,7 @@ type Chunk struct {
 
 func (x *Chunk) Reset() {
 	*x = Chunk{}
-	mi := &file_noded_proto_msgTypes[38]
+	mi := &file_proto_noded_proto_msgTypes[38]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1873,7 +1873,7 @@ func (x *Chunk) String() string {
 func (*Chunk) ProtoMessage() {}
 
 func (x *Chunk) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[38]
+	mi := &file_proto_noded_proto_msgTypes[38]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1886,7 +1886,7 @@ func (x *Chunk) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Chunk.ProtoReflect.Descriptor instead.
 func (*Chunk) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{38}
+	return file_proto_noded_proto_rawDescGZIP(), []int{38}
 }
 
 func (x *Chunk) GetData() []byte {
@@ -1911,7 +1911,7 @@ type PcapRequest struct {
 
 func (x *PcapRequest) Reset() {
 	*x = PcapRequest{}
-	mi := &file_noded_proto_msgTypes[39]
+	mi := &file_proto_noded_proto_msgTypes[39]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1923,7 +1923,7 @@ func (x *PcapRequest) String() string {
 func (*PcapRequest) ProtoMessage() {}
 
 func (x *PcapRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[39]
+	mi := &file_proto_noded_proto_msgTypes[39]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1936,7 +1936,7 @@ func (x *PcapRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PcapRequest.ProtoReflect.Descriptor instead.
 func (*PcapRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{39}
+	return file_proto_noded_proto_rawDescGZIP(), []int{39}
 }
 
 func (x *PcapRequest) GetIface() string {
@@ -1989,7 +1989,7 @@ type WhoAmIRequest struct {
 
 func (x *WhoAmIRequest) Reset() {
 	*x = WhoAmIRequest{}
-	mi := &file_noded_proto_msgTypes[40]
+	mi := &file_proto_noded_proto_msgTypes[40]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2001,7 +2001,7 @@ func (x *WhoAmIRequest) String() string {
 func (*WhoAmIRequest) ProtoMessage() {}
 
 func (x *WhoAmIRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[40]
+	mi := &file_proto_noded_proto_msgTypes[40]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2014,7 +2014,7 @@ func (x *WhoAmIRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use WhoAmIRequest.ProtoReflect.Descriptor instead.
 func (*WhoAmIRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{40}
+	return file_proto_noded_proto_rawDescGZIP(), []int{40}
 }
 
 type WhoAmIResponse struct {
@@ -2029,7 +2029,7 @@ type WhoAmIResponse struct {
 
 func (x *WhoAmIResponse) Reset() {
 	*x = WhoAmIResponse{}
-	mi := &file_noded_proto_msgTypes[41]
+	mi := &file_proto_noded_proto_msgTypes[41]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2041,7 +2041,7 @@ func (x *WhoAmIResponse) String() string {
 func (*WhoAmIResponse) ProtoMessage() {}
 
 func (x *WhoAmIResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[41]
+	mi := &file_proto_noded_proto_msgTypes[41]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2054,7 +2054,7 @@ func (x *WhoAmIResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use WhoAmIResponse.ProtoReflect.Descriptor instead.
 func (*WhoAmIResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{41}
+	return file_proto_noded_proto_rawDescGZIP(), []int{41}
 }
 
 func (x *WhoAmIResponse) GetDevice() string {
@@ -2095,7 +2095,7 @@ type ResetRequest struct {
 
 func (x *ResetRequest) Reset() {
 	*x = ResetRequest{}
-	mi := &file_noded_proto_msgTypes[42]
+	mi := &file_proto_noded_proto_msgTypes[42]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2107,7 +2107,7 @@ func (x *ResetRequest) String() string {
 func (*ResetRequest) ProtoMessage() {}
 
 func (x *ResetRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[42]
+	mi := &file_proto_noded_proto_msgTypes[42]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2120,7 +2120,7 @@ func (x *ResetRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ResetRequest.ProtoReflect.Descriptor instead.
 func (*ResetRequest) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{42}
+	return file_proto_noded_proto_rawDescGZIP(), []int{42}
 }
 
 func (x *ResetRequest) GetWipe() string {
@@ -2147,7 +2147,7 @@ type ResetPreflightResponse struct {
 
 func (x *ResetPreflightResponse) Reset() {
 	*x = ResetPreflightResponse{}
-	mi := &file_noded_proto_msgTypes[43]
+	mi := &file_proto_noded_proto_msgTypes[43]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2159,7 +2159,7 @@ func (x *ResetPreflightResponse) String() string {
 func (*ResetPreflightResponse) ProtoMessage() {}
 
 func (x *ResetPreflightResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[43]
+	mi := &file_proto_noded_proto_msgTypes[43]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2172,7 +2172,7 @@ func (x *ResetPreflightResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ResetPreflightResponse.ProtoReflect.Descriptor instead.
 func (*ResetPreflightResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{43}
+	return file_proto_noded_proto_rawDescGZIP(), []int{43}
 }
 
 func (x *ResetPreflightResponse) GetOk() bool {
@@ -2199,7 +2199,7 @@ type ResetResponse struct {
 
 func (x *ResetResponse) Reset() {
 	*x = ResetResponse{}
-	mi := &file_noded_proto_msgTypes[44]
+	mi := &file_proto_noded_proto_msgTypes[44]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2211,7 +2211,7 @@ func (x *ResetResponse) String() string {
 func (*ResetResponse) ProtoMessage() {}
 
 func (x *ResetResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_noded_proto_msgTypes[44]
+	mi := &file_proto_noded_proto_msgTypes[44]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2224,7 +2224,7 @@ func (x *ResetResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ResetResponse.ProtoReflect.Descriptor instead.
 func (*ResetResponse) Descriptor() ([]byte, []int) {
-	return file_noded_proto_rawDescGZIP(), []int{44}
+	return file_proto_noded_proto_rawDescGZIP(), []int{44}
 }
 
 func (x *ResetResponse) GetRemoved() []string {
@@ -2241,11 +2241,11 @@ func (x *ResetResponse) GetRebooting() bool {
 	return false
 }
 
-var File_noded_proto protoreflect.FileDescriptor
+var File_proto_noded_proto protoreflect.FileDescriptor
 
-const file_noded_proto_rawDesc = "" +
+const file_proto_noded_proto_rawDesc = "" +
 	"\n" +
-	"\vnoded.proto\x12\bnoded.v1\"\x0f\n" +
+	"\x11proto/noded.proto\x12\bnoded.v1\"\x0f\n" +
 	"\rStatusRequest\"\xa0\x04\n" +
 	"\x0eStatusResponse\x12#\n" +
 	"\rimage_version\x18\x01 \x01(\tR\fimageVersion\x12!\n" +
@@ -2401,22 +2401,22 @@ const file_noded_proto_rawDesc = "" +
 	"\x04Pcap\x12\x15.noded.v1.PcapRequest\x1a\x0f.noded.v1.Chunk0\x01\x12;\n" +
 	"\x06WhoAmI\x12\x17.noded.v1.WhoAmIRequest\x1a\x18.noded.v1.WhoAmIResponse\x12J\n" +
 	"\x0eResetPreflight\x12\x16.noded.v1.ResetRequest\x1a .noded.v1.ResetPreflightResponse\x128\n" +
-	"\x05Reset\x12\x16.noded.v1.ResetRequest\x1a\x17.noded.v1.ResetResponseB1Z/github.com/vmd1-lab/edge-node-image/gen/nodedv1b\x06proto3"
+	"\x05Reset\x12\x16.noded.v1.ResetRequest\x1a\x17.noded.v1.ResetResponseB)Z'github.com/vmd1-lab/talaria/gen/nodedv1b\x06proto3"
 
 var (
-	file_noded_proto_rawDescOnce sync.Once
-	file_noded_proto_rawDescData []byte
+	file_proto_noded_proto_rawDescOnce sync.Once
+	file_proto_noded_proto_rawDescData []byte
 )
 
-func file_noded_proto_rawDescGZIP() []byte {
-	file_noded_proto_rawDescOnce.Do(func() {
-		file_noded_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_noded_proto_rawDesc), len(file_noded_proto_rawDesc)))
+func file_proto_noded_proto_rawDescGZIP() []byte {
+	file_proto_noded_proto_rawDescOnce.Do(func() {
+		file_proto_noded_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_proto_noded_proto_rawDesc), len(file_proto_noded_proto_rawDesc)))
 	})
-	return file_noded_proto_rawDescData
+	return file_proto_noded_proto_rawDescData
 }
 
-var file_noded_proto_msgTypes = make([]protoimpl.MessageInfo, 46)
-var file_noded_proto_goTypes = []any{
+var file_proto_noded_proto_msgTypes = make([]protoimpl.MessageInfo, 46)
+var file_proto_noded_proto_goTypes = []any{
 	(*StatusRequest)(nil),               // 0: noded.v1.StatusRequest
 	(*StatusResponse)(nil),              // 1: noded.v1.StatusResponse
 	(*LogsRequest)(nil),                 // 2: noded.v1.LogsRequest
@@ -2464,7 +2464,7 @@ var file_noded_proto_goTypes = []any{
 	(*ResetResponse)(nil),               // 44: noded.v1.ResetResponse
 	nil,                                 // 45: noded.v1.StatusResponse.UnitsEntry
 }
-var file_noded_proto_depIdxs = []int32{
+var file_proto_noded_proto_depIdxs = []int32{
 	45, // 0: noded.v1.StatusResponse.units:type_name -> noded.v1.StatusResponse.UnitsEntry
 	0,  // 1: noded.v1.Noded.Status:input_type -> noded.v1.StatusRequest
 	2,  // 2: noded.v1.Noded.Logs:input_type -> noded.v1.LogsRequest
@@ -2523,26 +2523,26 @@ var file_noded_proto_depIdxs = []int32{
 	0,  // [0:1] is the sub-list for field type_name
 }
 
-func init() { file_noded_proto_init() }
-func file_noded_proto_init() {
-	if File_noded_proto != nil {
+func init() { file_proto_noded_proto_init() }
+func file_proto_noded_proto_init() {
+	if File_proto_noded_proto != nil {
 		return
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_noded_proto_rawDesc), len(file_noded_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_proto_noded_proto_rawDesc), len(file_proto_noded_proto_rawDesc)),
 			NumEnums:      0,
 			NumMessages:   46,
 			NumExtensions: 0,
 			NumServices:   1,
 		},
-		GoTypes:           file_noded_proto_goTypes,
-		DependencyIndexes: file_noded_proto_depIdxs,
-		MessageInfos:      file_noded_proto_msgTypes,
+		GoTypes:           file_proto_noded_proto_goTypes,
+		DependencyIndexes: file_proto_noded_proto_depIdxs,
+		MessageInfos:      file_proto_noded_proto_msgTypes,
 	}.Build()
-	File_noded_proto = out.File
-	file_noded_proto_goTypes = nil
-	file_noded_proto_depIdxs = nil
+	File_proto_noded_proto = out.File
+	file_proto_noded_proto_goTypes = nil
+	file_proto_noded_proto_depIdxs = nil
 }

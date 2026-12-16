@@ -2,7 +2,7 @@
 
 package main
 
-import "github.com/vmd1-lab/edge-node-image/internal/auth"
+import "github.com/vmd1-lab/talaria/internal/auth"
 
 const debugBuild = false
 

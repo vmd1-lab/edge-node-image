@@ -3,8 +3,8 @@ package server
 import (
 	"testing"
 
-	pb "github.com/vmd1-lab/edge-node-image/gen/nodedv1"
-	"github.com/vmd1-lab/edge-node-image/internal/auth"
+	pb "github.com/vmd1-lab/talaria/gen/nodedv1"
+	"github.com/vmd1-lab/talaria/internal/auth"
 )
 
 // Every RPC in the service must be classified: an unlisted method would silently need admin, and a new read-only RPC that

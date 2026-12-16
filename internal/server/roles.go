@@ -9,9 +9,9 @@ import (
 
 	"google.golang.org/grpc"
 
-	pb "github.com/vmd1-lab/edge-node-image/gen/nodedv1"
-	"github.com/vmd1-lab/edge-node-image/internal/auth"
-	"github.com/vmd1-lab/edge-node-image/internal/config"
+	pb "github.com/vmd1-lab/talaria/gen/nodedv1"
+	"github.com/vmd1-lab/talaria/internal/auth"
+	"github.com/vmd1-lab/talaria/internal/config"
 )
 
 // methodRoles is the least role each RPC needs. A method missing from the table needs admin (fail closed).

@@ -17,7 +17,7 @@ import (
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
 
-	pb "github.com/vmd1-lab/edge-node-image/gen/nodedv1"
+	pb "github.com/vmd1-lab/talaria/gen/nodedv1"
 )
 
 const usage = `usage: nodectl [--addr host:port] [--no-kube] [--yes] <command> [args]
@@ -134,7 +134,7 @@ func run(ctx context.Context, e *env, args []string) error {
 			return err
 		}
 		for _, f := range rest {
-			c := exec.CommandContext(ctx, "gh", "attestation", "verify", f, "-R", "vmd1-lab/edge-node-image")
+			c := exec.CommandContext(ctx, "gh", "attestation", "verify", f, "-R", "vmd1-lab/talaria")
 			c.Stdout, c.Stderr = os.Stdout, os.Stderr
 			if err := c.Run(); err != nil {
 				return fmt.Errorf("%s: attestation did not verify: %w", f, err)
