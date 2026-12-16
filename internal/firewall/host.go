@@ -11,7 +11,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/vmd1/edge-node-image/internal/config"
+	"github.com/vmd1-lab/edge-node-image/internal/config"
 )
 
 const LKGPath = "/var/lib/edge/config/firewall.nft"

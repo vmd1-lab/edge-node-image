@@ -36,7 +36,7 @@ install -m 0755 "$cache/tailscale_${TAILSCALE_VERSION}_${arch}/tailscaled" "$tre
 
 # update source: a rolling release per architecture (sysupdate cannot tell architectures apart by file name)
 case "$arch" in arm64) ch=stable-arm64;; *) ch=stable-amd64;; esac
-echo "https://github.com/vmd1/edge-node-image/releases/download/$ch/" > "$tree/usr/lib/edge/update-url"
+echo "https://github.com/vmd1-lab/edge-node-image/releases/download/$ch/" > "$tree/usr/lib/edge/update-url"
 # trust only our own key for update manifests (Debian's default keyring is replaced); the debug profile brings its own
 if [ -s signing/edge-node-image.pub.gpg ]; then
   mkdir -p "$tree/usr/lib/systemd"
