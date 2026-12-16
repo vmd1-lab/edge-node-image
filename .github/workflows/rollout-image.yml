@@ -7,19 +7,68 @@ on:
   pull_request:
     paths: [rollout/**, .github/workflows/rollout-image.yml, nodectl/**]
 
+env:
+  IMAGE: ghcr.io/vmd1-lab/edge-rollout
+
+# Each architecture is built on its own native runner (the CronJob runs on the control plane, which is arm64). Pull
+# requests only build; on main each build is pushed by digest and then joined into one multi-arch :latest.
 jobs:
-  image:
-    runs-on: ubuntu-24.04
+  build:
+    strategy:
+      matrix:
+        include:
+          - runner: ubuntu-24.04
+            arch: amd64
+          - runner: ubuntu-24.04-arm
+            arch: arm64
+    runs-on: ${{ matrix.runner }}
     permissions:
       contents: read
       packages: write
     steps:
       - uses: actions/checkout@v4
-      - run: docker build -f rollout/Dockerfile -t ghcr.io/vmd1-lab/edge-rollout:latest .
-      - name: push
+      - uses: docker/setup-buildx-action@v3
+      - name: build
+        if: github.event_name != 'push'
+        run: docker buildx build -f rollout/Dockerfile .
+      - name: log in
         if: github.event_name == 'push'
+        env:
+          TOKEN: ${{ github.token }}
+        run: echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+      - name: build and push by digest
+        if: github.event_name == 'push'
+        run: |
+          docker buildx build -f rollout/Dockerfile --provenance=false --metadata-file meta.json \
+            --output type=image,name=$IMAGE,push-by-digest=true,name-canonical=true,push=true .
+          mkdir digests
+          digest=$(jq -r '."containerimage.digest"' meta.json)
+          touch "digests/${digest#sha256:}"
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'push'
+        with:
+          name: digest-${{ matrix.arch }}
+          path: digests/*
+          retention-days: 1
+          if-no-files-found: error
+
+  manifest:
+    if: github.event_name == 'push'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      packages: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: digest-*
+          path: digests
+          merge-multiple: true
+      - uses: docker/setup-buildx-action@v3
+      - name: join into one tag
         env:
           TOKEN: ${{ github.token }}
         run: |
           echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
-          docker push ghcr.io/vmd1-lab/edge-rollout:latest
+          docker buildx imagetools create -t "$IMAGE:latest" $(cd digests && printf "$IMAGE@sha256:%s " *)
+          docker buildx imagetools inspect "$IMAGE:latest"
