@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	pb "github.com/vmd1-lab/edge-node-image/gen/nodedv1"
+	pb "github.com/vmd1-lab/talaria/gen/nodedv1"
 )
 
 func region(node string) string {

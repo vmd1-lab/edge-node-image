@@ -1,4 +1,4 @@
-# edge-node-image
+# talaria
 
 A read-only Debian 13 image for the six 1 GB OCI edge nodes of the `vmd1` k3s cluster, updated in place with
 `systemd-sysupdate` (A/B root slots), with a small gRPC agent (`noded`) and its client (`nodectl`) instead of SSH.

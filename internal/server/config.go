@@ -13,8 +13,8 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	pb "github.com/vmd1-lab/edge-node-image/gen/nodedv1"
-	"github.com/vmd1-lab/edge-node-image/internal/config"
+	pb "github.com/vmd1-lab/talaria/gen/nodedv1"
+	"github.com/vmd1-lab/talaria/internal/config"
 )
 
 func (s *Server) overrides() *config.Overrides {
