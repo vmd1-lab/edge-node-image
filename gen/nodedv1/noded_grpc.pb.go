@@ -5,7 +5,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.6.2
 // - protoc             v7.36.2
-// source: noded.proto
+// source: proto/noded.proto
 
 package nodedv1
 
@@ -1051,5 +1051,5 @@ var Noded_ServiceDesc = grpc.ServiceDesc{
 			ServerStreams: true,
 		},
 	},
-	Metadata: "noded.proto",
+	Metadata: "proto/noded.proto",
 }
