@@ -1,4 +1,4 @@
-module github.com/vmd1-lab/edge-node-image
+module github.com/vmd1-lab/talaria
 
 go 1.26.9
 

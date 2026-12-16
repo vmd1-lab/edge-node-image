@@ -4,7 +4,7 @@ syntax = "proto3";
 
 package noded.v1;
 
-option go_package = "github.com/vmd1-lab/edge-node-image/gen/nodedv1";
+option go_package = "github.com/vmd1-lab/talaria/gen/nodedv1";
 
 service Noded {
   rpc Status(StatusRequest) returns (StatusResponse);
