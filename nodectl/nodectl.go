@@ -78,6 +78,30 @@ func Main(ctx context.Context, prog string, args []string) int {
 	return 0
 }
 
+// attestationRepos are the names releases were attested under: a certificate keeps the repo name it was built with,
+// so releases from before the rename to talaria only verify against the old one.
+var attestationRepos = []string{"vmd1-lab/talaria", "vmd1-lab/edge-node-image"}
+
+// verifyAttestation succeeds if the file verifies against any of attestationRepos, and shows the output of that run
+// (or of the current name's run when none does).
+func verifyAttestation(ctx context.Context, file string) error {
+	var firstOut []byte
+	var firstErr error
+	for _, repo := range attestationRepos {
+		out, err := exec.CommandContext(ctx, "gh", "attestation", "verify", file, "-R", repo).CombinedOutput()
+		if err == nil {
+			os.Stdout.Write(out)
+			fmt.Printf("%s: verified (built as %s)\n", file, repo)
+			return nil
+		}
+		if firstErr == nil {
+			firstOut, firstErr = out, err
+		}
+	}
+	os.Stderr.Write(firstOut)
+	return firstErr
+}
+
 func kubectl(ctx context.Context, args ...string) (string, error) {
 	out, err := exec.CommandContext(ctx, "kubectl", args...).CombinedOutput()
 	return strings.TrimSpace(string(out)), err
@@ -134,9 +158,7 @@ func run(ctx context.Context, e *env, args []string) error {
 			return err
 		}
 		for _, f := range rest {
-			c := exec.CommandContext(ctx, "gh", "attestation", "verify", f, "-R", "vmd1-lab/talaria")
-			c.Stdout, c.Stderr = os.Stdout, os.Stderr
-			if err := c.Run(); err != nil {
+			if err := verifyAttestation(ctx, f); err != nil {
 				return fmt.Errorf("%s: attestation did not verify: %w", f, err)
 			}
 		}
