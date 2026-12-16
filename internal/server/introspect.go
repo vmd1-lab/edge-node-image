@@ -17,8 +17,8 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	pb "github.com/vmd1/edge-node-image/gen/nodedv1"
-	"github.com/vmd1/edge-node-image/internal/inspect"
+	pb "github.com/vmd1-lab/edge-node-image/gen/nodedv1"
+	"github.com/vmd1-lab/edge-node-image/internal/inspect"
 )
 
 // ServiceUnits are the only units Service may touch (status for all, start/stop/restart for the same list).

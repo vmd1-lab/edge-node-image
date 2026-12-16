@@ -15,7 +15,7 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	pb "github.com/vmd1/edge-node-image/gen/nodedv1"
+	pb "github.com/vmd1-lab/edge-node-image/gen/nodedv1"
 )
 
 // resetTargets are what each wipe mode deletes, relative to the root. /var itself (the mount), lost+found and the root and

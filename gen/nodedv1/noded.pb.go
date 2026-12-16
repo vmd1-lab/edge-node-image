@@ -2401,7 +2401,7 @@ const file_noded_proto_rawDesc = "" +
 	"\x04Pcap\x12\x15.noded.v1.PcapRequest\x1a\x0f.noded.v1.Chunk0\x01\x12;\n" +
 	"\x06WhoAmI\x12\x17.noded.v1.WhoAmIRequest\x1a\x18.noded.v1.WhoAmIResponse\x12J\n" +
 	"\x0eResetPreflight\x12\x16.noded.v1.ResetRequest\x1a .noded.v1.ResetPreflightResponse\x128\n" +
-	"\x05Reset\x12\x16.noded.v1.ResetRequest\x1a\x17.noded.v1.ResetResponseB-Z+github.com/vmd1/edge-node-image/gen/nodedv1b\x06proto3"
+	"\x05Reset\x12\x16.noded.v1.ResetRequest\x1a\x17.noded.v1.ResetResponseB1Z/github.com/vmd1-lab/edge-node-image/gen/nodedv1b\x06proto3"
 
 var (
 	file_noded_proto_rawDescOnce sync.Once

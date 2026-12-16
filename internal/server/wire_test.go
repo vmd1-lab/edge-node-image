@@ -11,8 +11,8 @@ import (
 	"google.golang.org/grpc/status"
 	"google.golang.org/grpc/test/bufconn"
 
-	pb "github.com/vmd1/edge-node-image/gen/nodedv1"
-	"github.com/vmd1/edge-node-image/internal/auth"
+	pb "github.com/vmd1-lab/edge-node-image/gen/nodedv1"
+	"github.com/vmd1-lab/edge-node-image/internal/auth"
 )
 
 // serve starts the real gRPC server with the real interceptors on an in-memory listener.
