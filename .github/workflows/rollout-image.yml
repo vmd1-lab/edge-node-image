@@ -15,11 +15,14 @@ jobs:
       packages: write
     steps:
       - uses: actions/checkout@v4
-      - run: docker build -f rollout/Dockerfile -t ghcr.io/vmd1-lab/edge-rollout:latest .
-      - name: push
+      - uses: docker/setup-buildx-action@v3
+      - name: log in
         if: github.event_name == 'push'
         env:
           TOKEN: ${{ github.token }}
+        run: echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+      # both architectures: the CronJob runs on the control plane, which is arm64
+      - name: build (and push on main)
         run: |
-          echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
-          docker push ghcr.io/vmd1-lab/edge-rollout:latest
+          docker buildx build -f rollout/Dockerfile --platform linux/amd64,linux/arm64 --provenance=false \
+            ${{ github.event_name == 'push' && '--push' || '' }} -t ghcr.io/vmd1-lab/edge-rollout:latest .
