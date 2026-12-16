@@ -6,7 +6,7 @@ import (
 	"os"
 	"os/signal"
 
-	"github.com/vmd1/edge-node-image/nodectl"
+	"github.com/vmd1-lab/edge-node-image/nodectl"
 )
 
 func main() {

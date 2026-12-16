@@ -22,8 +22,8 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	pb "github.com/vmd1/edge-node-image/gen/nodedv1"
-	"github.com/vmd1/edge-node-image/internal/auth"
+	pb "github.com/vmd1-lab/edge-node-image/gen/nodedv1"
+	"github.com/vmd1-lab/edge-node-image/internal/auth"
 )
 
 // Paths are overridable so tests can point at a fixture tree.

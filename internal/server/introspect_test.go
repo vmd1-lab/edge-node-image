@@ -16,7 +16,7 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	pb "github.com/vmd1/edge-node-image/gen/nodedv1"
+	pb "github.com/vmd1-lab/edge-node-image/gen/nodedv1"
 )
 
 type chunkStream struct {
