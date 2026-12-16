@@ -18,10 +18,10 @@ import (
 
 	"google.golang.org/grpc"
 
-	"github.com/vmd1/edge-node-image/internal/auth"
-	"github.com/vmd1/edge-node-image/internal/config"
-	"github.com/vmd1/edge-node-image/internal/firewall"
-	"github.com/vmd1/edge-node-image/internal/server"
+	"github.com/vmd1-lab/edge-node-image/internal/auth"
+	"github.com/vmd1-lab/edge-node-image/internal/config"
+	"github.com/vmd1-lab/edge-node-image/internal/firewall"
+	"github.com/vmd1-lab/edge-node-image/internal/server"
 )
 
 func main() {
